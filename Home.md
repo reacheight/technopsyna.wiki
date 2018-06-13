@@ -1,1 +1,3 @@
-Welcome to the TechnoconfBot wiki!
+## Techoconfa Wiki
+* [FAQ](../wiki/FAQ)
+* [Материалы для подготовки](../wiki/Материалы-для-подготовки)
