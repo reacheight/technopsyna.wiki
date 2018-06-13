@@ -25,6 +25,7 @@
     * [слитые курсы фоксфорда](https://github.com/limitedeternity/foxford_courses)
 * ##### Физика
     * http://mathus.ru/phys/index.php - теория и задачи для ЕГЭ и олимпиад, задачи с олимпиад и ЕГЭ прошлых лет
+    * http://abitu.net/courses - курсы от МФТИ для подготовки к ЕГЭ и олимпиадам
     * [слитые курсы фоксфорда](https://github.com/limitedeternity/foxford_courses)
 * ##### Русский язык
     * http://russkiy-na-5.ru/sections/ege - теория и задачи для ЕГЭ по русскому
