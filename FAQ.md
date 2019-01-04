@@ -31,4 +31,4 @@
   **A**: http://postypashki.ru/подготовка/
 
 * **Q**: Где найти варианты статграда?\
-  **A**: [Инструкция.](https://github.com/reacheight/TechnoconfBot/wiki/Поиск-вариантов-статграда).
+  **A**: [Инструкция](https://github.com/reacheight/TechnoconfBot/wiki/Поиск-вариантов-статграда).
