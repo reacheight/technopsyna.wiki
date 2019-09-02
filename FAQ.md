@@ -8,10 +8,7 @@
   **A**: [Материалы для подготовки](../wiki/Материалы-для-подготовки).
  
 * **Q**: Как сдали техноконфы прошлых лет?\
-  **A**: 
-  * 2016: [результаты и вузы](https://docs.google.com/spreadsheets/d/1K1F-emuc6Eny9Gm-hcrGnWnUa5bkAb3UZ0P43z6T51w/edit#gid=0)
-  * 2017: [результаты](https://docs.google.com/spreadsheets/d/1ntTLEopNHUCNeMI2pt-J13F1ndD6CQSBnHzjQHcnnMY/edit#gid=0), [вузы](https://docs.google.com/spreadsheets/d/1EC6TpP556aXbe0AnuCscvGdDkno4UaYBxCgh1id2Cnw/edit#gid=183827852)
-  * 2018: [результаты и вузы](https://docs.google.com/spreadsheets/d/1mkhwjdoQOnmznHJGI8Z8DLwIbila3EQY6_gqozXai38/edit#gid=0)
+  **A**: [Вот так](https://docs.google.com/spreadsheets/d/1vIg-y-hAbBc3z20kuPZUUg6mKHae9Yxkd6pCQyTopRg/edit#gid=1434742428).
 
 * **Q**: Как начать готовиться к ЕГЭ?\
   **A**: Сначала решаешь несколько вариантов полностью по времени экзамена. Находишь ошибки, слабые места. Потом изучаешь теорию и прорешиваешь задания по проблемным темам. Снова прорешиваешь несколько вариантов, смотришь на прогресс. Повторяешь цикл до той поры, пока не добьёшься желаемого результата.
